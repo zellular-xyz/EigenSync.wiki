@@ -33,7 +33,7 @@ The service includes an aggregator that monitors events emitted on the Ethereum 
 
 The following diagram illustrates the architecture and flow of the Synchronizer service:
 
-![EigenLayer Synchronizer Diagram](./overview-light.png)
+![EigenLayer Synchronizer Diagram](https://raw.githubusercontent.com/Inspector-Butters/EigenSync/main/overview-light.png)
 
 ## Current Milestones and Future Goals
 
